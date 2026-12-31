@@ -7,6 +7,12 @@ Uses NootedRed and successfully boots macOS 15 (Sequoia).
 2. Wi-Fi and Bluetooth don't. A sarcastic thanks to Realtek.
 3. Feel free to discover the remaining limitations and advantages yourself.
 4. Generate your own SMBIOS identifiers (`Serial`, `UUID`, `MLB`, `ROM`) before using this EFI.
-5. Follow the [Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/).
+5. Follow the [Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)
+
+On a side note: After installation, if it gets stuck on the apple logo: force shutdown the system and disable NootedRed and try booting again. If it boots, open a terminal and run 
+`sudo defaults write /Library/Preferences/com.apple.coremedia allowMetalTransferSession -bool NO
+sudo chmod 644 /Library/Preferences/com.apple.coremedia.plist`
+
+and reboot with NootedRed enabled. 
 
 These configurations may or may NOT work for you, even if you have the exact same device and model. I shall NOT be responsible for any kind of issues or damages.
