@@ -1,4 +1,4 @@
-# HP 247 G8 — Ryzentosh EFI
+# HP247G8 -- hackintosh EFI
 
 A fairly functional OpenCore Ryzentosh EFI for the HP 247 G8, using NootedRed. Successfully boots macOS 15 (Sequoia).
 
