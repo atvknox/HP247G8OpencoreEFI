@@ -1,6 +1,10 @@
-This is a fairly functional "ryzentosh", it uses NootedRed 9.x build, suspend/resume, battery indicator, media keys, audio, brightness, graphic accel etc. 
-and almost everything works EXCEPT wifi/BT. A sarcastic thanks to realtek for that. 
+# HP 247 G8 — Ryzentosh EFI
 
-Ofc, these may or may not work on your device and in either case, I won't be responsible for any kinda of bad surprises. 
+A fairly functional OpenCore Ryzentosh EFI for the HP 247 G8, using NootedRed. Successfully boots macOS 15 (Sequoia).
 
-Users are expected to follow Dortania's guide, generate their own UUID, Serial numbers, MLB, ROM etc. 
+1. Suspend / resume, graphics acceleration, battery indicator, media keys, audio and brightness work.
+2. Wi-Fi and Bluetooth don't. A sarcastic thanks to Realtek.
+3. Generate your own SMBIOS identifiers (`Serial`, `UUID`, `MLB`, `ROM`) before using this EFI.
+4. Follow the [Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/).
+
+These configurations may or may NOT work for you, even if you have the exact same device and model. I shall NOT be responsible for any issues or damages.
